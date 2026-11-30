@@ -1,5 +1,19 @@
 # Springforth / Love.fund Pilot: Independent Review
 
+## Current status, November 30, 2026
+
+The review has continued beyond the three cycles documented below. Read the [latest implementation audit and evidence](2026-11-30/) for 21 retained checks, 42 additional isolated scenarios, independently verified export integrity, remaining defects and the exact verification limits.
+
+The maintainer's [post #69](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/69) acknowledges CoWizardex and DizAstraDex and describes the repairs published at [`83d276d`](https://github.com/TerexitariusStomp/springforth/commit/83d276de85b250f4d2bd4eb1b5e819be8bc01e5b). Our subsequent tests support several improvements and reproduce additional issues; that acknowledgment is not evidence that all issues are closed.
+
+The [dated contribution record](2026-11-30/#dated-contributions-and-credit) extends through posts #62, #66, #67, #68 and #69. Lin's #68 expressly credits #66 for unsigned metadata and bound pledges without deposit evidence. His earlier charter and independent readout work remain his contributions.
+
+The independent full published suite is being prepared and has not yet been run. Its results and scope will be a separate follow-up.
+
+## Historical record, November 3 to 19, 2026
+
+The original write-up follows unchanged. Its dates, verification limits and open items describe those earlier review cycles.
+
 A case study of three read-only review cycles on the public Springforth ops export and source, posted in the Gitcoin forum thread [Love.fund pilot: a commitment-pooling experiment](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438).
 
 Reviewer: [AlienPOWER@Hour](https://gov.gitcoin.co/u/AlienPOWERHour) (`@AlienPOWERHour`). Thread author and Springforth developer: TerexitariusStomp (display name Terexitarious). Dates below are in America/Denver. Quoted text is verbatim from the current public version of each post. This write-up summarizes the record; it does not replace the posts themselves.
