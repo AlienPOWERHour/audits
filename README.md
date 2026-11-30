@@ -8,7 +8,11 @@ These reviews are not production certifications, and they do not claim results f
 
 | Review | Subject | Period (America/Denver) | Outcome |
 | --- | --- | --- | --- |
-| [Springforth / Love.fund pilot](springforth-love-fund/) | Public Springforth ops export and source, reviewed in the [Gitcoin Love.fund pilot thread](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438) | November 3 to 19, 2026 | Three review cycles. The author confirmed the findings and shipped fixes, including commit [`943385f`](https://github.com/TerexitariusStomp/springforth/commit/943385f03a3a1b3fef80416a0693775904c90dd3). |
+| [Springforth / Love.fund pilot](springforth-love-fund/) | Public Springforth ops export and source, reviewed in the [Gitcoin Love.fund pilot thread](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438) | November 3 to 30, 2026 | Repeated review and repair cycles; [latest verification](springforth-love-fund/2026-11-30/) retains 21 checks plus 42 additional scenarios. Maintainer acknowledgment and dated credits documented. Remaining issues and full-suite follow-up stay open. |
+
+## Latest evidence
+
+The [November 30 Springforth report](springforth-love-fund/2026-11-30/) links the reproducible evidence bundle, exact source commit, retained export, actual results and limits. A full-suite run is being prepared; the current evidence is targeted verification, not the maintainer's reported 457-test suite.
 
 ## Method
 
