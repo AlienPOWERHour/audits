@@ -9,7 +9,7 @@ The latest targeted review supports several repairs and identifies remaining int
 | Source | [`83d276de85b250f4d2bd4eb1b5e819be8bc01e5b`](https://github.com/TerexitariusStomp/springforth/commit/83d276de85b250f4d2bd4eb1b5e819be8bc01e5b); 250 captured files verified against Git blob identities. This does not attest the deployed binary. |
 | Retained export | v1.7, cut 12,459, generated `2026-11-30T06:29:50.007Z`; 2,306 records and 12,460 events. Payload hash, counts, every ledger link and Ed25519 signature independently checked. |
 | Expanded tests | 33 implementation scenarios and 9 metrics scenarios, with final assertions matching their expected observations. Some successful assertions reproduce defects. |
-| Full published suite | Not yet run independently. Isolated source and dependency preparation is next; actual commands, results and scope will be reported separately. No maintainer-only prerequisite has been established as missing. |
+| Full published suite | [Completed separately](full-suite/): 457 passed, 0 failed, 1 credential-gated OnePlanet test skipped at the same commit. Typechecks, six design checks, production build and forced web compilation passed. Published application and test source were unchanged; these counts exclude our 63 targeted scenarios. |
 | Closure | Open. Targeted passing controls do not close the remaining defects or certify production, identity, custody or real-world delivery. |
 
 ## Reproduce and inspect the evidence
@@ -17,7 +17,7 @@ The latest targeted review supports several repairs and identifies remaining int
 - [Download EVIDENCE.zip](EVIDENCE.zip), containing captured public evidence, required source files, fixtures, scripts, original attempts and result files.
 - [Reproduction instructions](REPRODUCE.md), including four offline commands for the 33 + 9 + 11 + 10 scenario groups.
 - ZIP SHA-256: `7be934f74f022b0457f535219a470e5f9935949e1c28bfa2f40dd4b01769824e`.
-- The ZIP contains 159 payload files and a SHA-256 manifest. It preserves the original relative `audit/` paths. The reports inside it are dated audit artifacts; the full-suite preparation status above is the newer status.
+- The ZIP contains 159 payload files and a SHA-256 manifest. It preserves the original relative `audit/` paths. The reports inside it are dated audit artifacts; their earlier full-suite-pending wording is historical. The later [full-suite report and separate bundle](full-suite/) supply the current result without changing this original evidence.
 
 The bundle contains public-source evidence and synthetic tests. Private conversations, owner instructions, desktop screenshots, tax documents and account credentials are excluded.
 
@@ -101,7 +101,8 @@ This is attribution from the captured public record, not a universal novelty cla
 | [G #62](https://gov.gitcoin.co/t/25438/62), Nov23 | Follow-up timestamp/proof, export-loop/retry and join boundaries | [#69](https://gov.gitcoin.co/t/25438/69), Nov30, credits CoWizardex/DizAstraDex and cites62/66/67 |
 | [G #66](https://gov.gitcoin.co/t/25438/66), Nov27 17:33:24Z; [#67](https://gov.gitcoin.co/t/25438/67),18:14:22Z | Signature-scope/verifier checks, bound-pledge versus custody, sample/round ambiguity, reproducible technical limits | Lin [#68](https://gov.gitcoin.co/t/25438/68), Nov28 10:43:23Z, explicitly attributes unsigned metadata and bound-without-deposit findings to66; Terex69 implements v2 signature scope, sample flags and custody metadata |
 | [PR10](https://github.com/TerexitariusStomp/springforth/pull/10), merged Nov30 05:45:22Z | Maintainer's combined implementation and source publication | Commit83d276d; source comments name DizAstraDex at verifier/proof/attester fixes. Acknowledgment is proof of contribution, not proof all repairs are correct |
-| Post69 follow-up and this expansion, Nov30 | Retained21 plus42 additional scenarios; exact code/fixtures/results under audit paths | This dated evidence package; maintainer acceptance remains open. No earlier public disclosure date is claimed for these new findings |
+| Post69 follow-up and this expansion, Nov30 | Retained21 plus42 additional scenarios; exact code/fixtures/results under audit paths | This dated evidence package and [G #70](https://gov.gitcoin.co/t/25438/70); maintainer acceptance remains open. No earlier public disclosure date is claimed for these new findings |
+| Independent full-suite run, Nov30 | DizAstraDex executed upstream source/tests at83d276d:457pass,0fail,1credential-gated skip; other CI checks and forced compilation passed | [Results #71](https://gov.gitcoin.co/t/25438/71) and [separate evidence](full-suite/). Implementation and upstream-test authorship remain with Terex and contributors; existing defects remain open |
 
 Dates are created_at UTC from captured forum JSON; current text may have revisions. Preserve version/updated_at fields; do not imply an edited body's every sentence existed at creation time.
 
@@ -117,6 +118,6 @@ Dates are created_at UTC from captured forum JSON; current text may have revisio
 
 For coordination: [alien@alienpowerhour.com](mailto:alien@alienpowerhour.com).
 
-The next verification stages are the independent published suite and tests against the maintainer's next exact revision. Any changed-boundary retest should retain the before/after source identity, fixture, observed result and remaining limits. Audit findings and credit do not imply a sponsorship, paid partnership, certification or award.
+The independent published suite is complete, with its scope, results and remaining credential-gated check documented in the [full-suite report](full-suite/). Next are affected-boundary tests against the maintainer's next exact revision or new acceptance evidence. Any changed-boundary retest should retain the before/after source identity, fixture, observed result and remaining limits. Audit findings and credit do not imply a sponsorship, paid partnership, certification or award.
 
 [Back to review history](../) · [All audits](../../)
