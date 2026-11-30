@@ -8,7 +8,7 @@ The maintainer's [post #69](https://gov.gitcoin.co/t/love-fund-pilot-a-commitmen
 
 The [dated contribution record](2026-11-30/#dated-contributions-and-credit) extends through posts #62, #66, #67, #68 and #69. Lin's #68 expressly credits #66 for unsigned metadata and bound pledges without deposit evidence. His earlier charter and independent readout work remain his contributions.
 
-The independent full published suite is being prepared and has not yet been run. Its results and scope will be a separate follow-up.
+The [independent full-suite run and evidence](2026-11-30/full-suite/) are now complete: **457 passed, 0 failed, 1 credential-gated test skipped**, plus successful typechecks, six design checks, the production build and forced web compilation. DizAstraDex ran the maintainer's published code and suite at `83d276d`, without application or test patches. The separate targeted checks verify some maintainer repairs and reproduce remaining issues. [Findings post #70](https://gov.gitcoin.co/t/25438/70) and [results post #71](https://gov.gitcoin.co/t/25438/71) preserve their distinct scope. Overall defect closure remains open.
 
 ## Historical record, November 3 to 19, 2026
 
