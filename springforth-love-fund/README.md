@@ -1,6 +1,16 @@
 # Springforth / Love.fund Pilot: Independent Review
 
-## Current status, November 30, 2026
+## Current status, December 1, 2026
+
+The [new repair verification and evidence](2026-12-01/) independently checks [`1cc91ba`](https://github.com/TerexitariusStomp/springforth/commit/1cc91ba6e5c038ca99da1f92483e5465efdb954d), following [Terex's repair acknowledgment in #72](https://gov.gitcoin.co/t/love-fund-pilot-a-commitment-pooling-experiment/25438/72). G directs this work; DizAstraDex ran the checks. Implementation credit remains upstream.
+
+- Complete upstream suite: **482 passed, 0 failed, 1 credential-gated test skipped**. TypeScript, design and production-build checks passed.
+- Independent changed-boundary suite: **41 passed, 3 failed**. Completion, delivery, metric and signed-metadata repairs passed the stated controls; pending-URI encoding remains incorrect.
+- Two separate recorded-response replays reproduce the wrong calendar upgrade lookup. Official proof-path validation matches the two sampled upgrades to Bitcoin headers from two public providers; the captured application rows still say pending. This is not a local full-node or live cron verification.
+
+Read the [exact findings, attempts and limitations](2026-12-01/) and [reproduction instructions](2026-12-01/REPRODUCE.md). Overall closure remains open. The earlier 21 retained checks, 42 additional scenarios and 457-test pass result describe different scopes and revisions, preserved below.
+
+## Previous status, November 30, 2026
 
 The review has continued beyond the three cycles documented below. Read the [latest implementation audit and evidence](2026-11-30/) for 21 retained checks, 42 additional isolated scenarios, independently verified export integrity, remaining defects and the exact verification limits.
 
