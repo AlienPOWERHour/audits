@@ -20,7 +20,7 @@ The [November 30 Springforth report](springforth-love-fund/2026-11-30/) links th
 
 ## Method
 
-Reviews are human-directed and supported by Guardian (private / in development) and AI collaborators. Typical constraints:
+Reviews are human-directed and supported by Guardian and my custom AI collaborators, both private projects still under development. Typical constraints:
 
 - Read-only use of public or sanitized information
 - No request for credentials, wallet keys, or access to funds
